@@ -7,7 +7,7 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #f1f4f9;
+    background: #eef2f7;
     padding: 30px;
 }
 
@@ -18,17 +18,17 @@ body {
 
 h1 {
     text-align: center;
-    color: #263b68;
+    color: #243b55;
     margin-bottom: 10px;
 }
 
 .subtitle {
     text-align: center;
-    color: #777;
+    color: #666;
     margin-bottom: 30px;
 }
 
-.form-container, .table-container {
+.form-box, .table-box {
     background: white;
     padding: 25px;
     border-radius: 12px;
@@ -37,24 +37,24 @@ h1 {
 }
 
 h2 {
-    color: #263b68;
+    color: #243b55;
     margin-bottom: 20px;
 }
 
-form {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px 20px;
+.form-group {
+    margin-bottom: 15px;
 }
 
 label {
+    display: block;
+    margin-bottom: 7px;
     font-weight: bold;
-    color: #444;
+    color: #333;
 }
 
 input {
     width: 100%;
-    padding: 12px;
+    padding: 11px;
     border: 1px solid #ccc;
     border-radius: 6px;
     font-size: 14px;
@@ -62,25 +62,31 @@ input {
 
 input:focus {
     outline: none;
-    border-color: #3768c7;
+    border-color: #2878d0;
 }
 
-form button {
-    padding: 12px;
-    background: #3768c7;
-    color: white;
+button {
+    padding: 11px 20px;
     border: none;
     border-radius: 6px;
+    background: #2878d0;
+    color: white;
     cursor: pointer;
-    font-size: 15px;
+    font-size: 14px;
+    margin-right: 8px;
 }
 
-form button:hover {
-    background: #244c9c;
+button:hover {
+    opacity: 0.85;
 }
 
-#cancelBtn {
+.clear-btn {
     background: #777;
+}
+
+.refresh-btn {
+    background: #15966b;
+    margin-bottom: 15px;
 }
 
 .table-container {
@@ -90,50 +96,43 @@ form button:hover {
 table {
     width: 100%;
     border-collapse: collapse;
-    min-width: 850px;
+    min-width: 900px;
 }
 
 th, td {
     padding: 13px;
+    border: 1px solid #ddd;
     text-align: center;
-    border-bottom: 1px solid #ddd;
 }
 
 th {
-    background: #263b68;
+    background: #243b55;
     color: white;
 }
 
-tr:hover {
-    background: #f5f7fc;
+tr:nth-child(even) {
+    background: #f4f7fb;
 }
 
 .edit-btn {
-    background: #e6a323;
-    color: white;
-    border: none;
-    padding: 8px 12px;
-    border-radius: 5px;
-    cursor: pointer;
-    margin: 3px;
+    background: #e6a11a;
+    margin-bottom: 5px;
 }
 
 .delete-btn {
     background: #dc3545;
-    color: white;
-    border: none;
-    padding: 8px 12px;
-    border-radius: 5px;
-    cursor: pointer;
-    margin: 3px;
 }
 
-@media(max-width: 650px) {
+@media(max-width: 600px) {
     body {
         padding: 12px;
     }
 
-    form {
-        grid-template-columns: 1fr;
+    .form-box, .table-box {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 24px;
     }
 }

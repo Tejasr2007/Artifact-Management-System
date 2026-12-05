@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Artifact Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Artifact Management System</h1>
+        <p class="subtitle">Manage Historical Artifacts</p>
+
+        <!-- ADD / UPDATE FORM -->
+
+        <div class="form-box">
+
+            <h2 id="formTitle">Add New Artifact</h2>
+
+            <form id="artifactForm">
+
+                <input type="hidden" id="artifactId">
+
+                <div class="form-group">
+                    <label for="artifactName">Artifact Name</label>
+                    <input type="text" id="artifactName"
+                        placeholder="Enter artifact name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="artifactCode">Artifact Code</label>
+                    <input type="text" id="artifactCode"
+                        placeholder="Enter artifact code" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="historicalPeriod">Historical Period</label>
+                    <input type="text" id="historicalPeriod"
+                        placeholder="Enter historical period" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="originCountry">Origin Country</label>
+                    <input type="text" id="originCountry"
+                        placeholder="Enter country" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="artifactCategory">Artifact Category</label>
+                    <input type="text" id="artifactCategory"
+                        placeholder="Enter category" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="acquisitionDate">Acquisition Date</label>
+                    <input type="date" id="acquisitionDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="estimatedValue">Estimated Value</label>
+                    <input type="number" id="estimatedValue"
+                        placeholder="Enter estimated value"
+                        step="0.01" min="0" required>
+                </div>
+
+                <button type="submit" id="submitBtn">
+                    Add Artifact
+                </button>
+
+                <button type="button" class="clear-btn"
+                    onclick="resetForm()">
+                    Clear
+                </button>
+
+            </form>
+
+        </div>
+
+
+        <!-- ARTIFACT TABLE -->
+
+        <div class="table-box">
+
+            <h2>Artifact Details</h2>
+
+            <button type="button" class="refresh-btn"
+                onclick="getArtifacts()">
+                Refresh Data
+            </button>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">ID</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">Code</th>
+                            <th scope="col">Period</th>
+                            <th scope="col">Country</th>
+                            <th scope="col">Category</th>
+                            <th scope="col">Date</th>
+                            <th scope="col">Value</th>
+                            <th scope="col">Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="artifactTable">
+
+                        <tr>
+                            <td colspan="9">Loading artifacts...</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
